@@ -1,0 +1,5 @@
+{
+  "name": "微信抽选助手 (Tablet Edition)",
+  "description": "基于 WeUI 规范的微信小程序风格随机数抽选器，专为平板大屏适配优化。",
+  "requestFramePermissions": []
+}
